@@ -2,7 +2,7 @@
 # Tools: Python (pandas)
 
 ## 1️⃣ Freelance Database Cleaning
-- Dataset: 500k+ rows
+- Dataset: 1k+ rows
 - Tasks: Deduplication, merging, normalization
 🔗 [View Repo](https://github.com/Kanco0/pydc2)
 
